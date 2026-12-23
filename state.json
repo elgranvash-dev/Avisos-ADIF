@@ -1,272 +1,334 @@
 {
- "docs": {
-  "/documents/20124/55031380/(03.12.2026)+-+Relación+de+personas+candidatas+admitidas+por+facultad+y+aula+para+la+realización+de+las+pruebas+selectivas.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/%2803.12.2026%29+-+Relaci%C3%B3n+de+personas+candidatas+admitidas+por+facultad+y+aula+para+la+realizaci%C3%B3n+de+las+pruebas+selectivas.pdf/40ab34f6-4233-3239-4060-0479d3640a9a?t=1796298366956",
-   "label": "(03.12.2026) - Relación de personas candidatas admitidas por facultad y aula para la realización de las pruebas selectivas",
-   "t": "1796298366956"
+  "docs": {
+    "/documents/20124/55031380/(03.12.2026)+-+Relación+de+personas+candidatas+admitidas+por+facultad+y+aula+para+la+realización+de+las+pruebas+selectivas.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/%2803.12.2026%29+-+Relaci%C3%B3n+de+personas+candidatas+admitidas+por+facultad+y+aula+para+la+realizaci%C3%B3n+de+las+pruebas+selectivas.pdf/40ab34f6-4233-3239-4060-0479d3640a9a?t=1796298366956",
+      "label": "(03.12.2026) - Relación de personas candidatas admitidas por facultad y aula para la realización de las pruebas selectivas",
+      "t": "1796298366956",
+      "uuid": "40ab34f6-4233-3239-4060-0479d3640a9a"
+    },
+    "/documents/20124/55031380/(10.11.2026)+-+Normas,+Composición+e+Instrucciones+hoja+de+respuesta.+Horarios+y+Facultades.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/%2810.11.2026%29+-+Normas%2C+Composici%C3%B3n+e+Instrucciones+hoja+de+respuesta.+Horarios+y+Facultades.pdf/cba86696-d791-749e-7cfe-365740c01cdd?t=1794331289150",
+      "label": "(10.11.2026) - Normas, Composición e Instrucciones hoja de respuesta. Horarios y Facultades",
+      "t": "1794331289150",
+      "uuid": "cba86696-d791-749e-7cfe-365740c01cdd"
+    },
+    "/documents/20124/55031380/(14.09.2026)-+Relación+provisional+de+personas+admitidas+y+excluidas.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/%2814.09.2026%29-+Relaci%C3%B3n+provisional+de+personas+admitidas+y+excluidas.pdf/cf963184-6789-5d78-e26c-a007b5f0e0d1?t=1789374184445",
+      "label": "(14.09.2026)- Relación provisional de personas admitidas y excluidas",
+      "t": "1789374184445",
+      "uuid": "cf963184-6789-5d78-e26c-a007b5f0e0d1"
+    },
+    "/documents/20124/55031380/(14.10.2026)+-+Fecha+de+examen,+distribución+general+por+sede+y+relación+definitiva+de+personas+admitidas+y+excluidas.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/%2814.10.2026%29+-+Fecha+de+examen%2C+distribuci%C3%B3n+general+por+sede+y+relaci%C3%B3n+definitiva+de+personas+admitidas+y+excluidas.pdf/e897a84d-1484-8cb7-eefa-4920cc233ffc?t=1791985986284",
+      "label": "(14.10.2026) - Fecha de examen, distribución general por sede y relación definitiva de personas admitidas y excluidas",
+      "t": "1791985986284",
+      "uuid": "e897a84d-1484-8cb7-eefa-4920cc233ffc"
+    },
+    "/documents/20124/55031380/(14.12.2026)+-+Guia+para+alegar+preguntas+de+las+pruebas+selectivas.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/%2814.12.2026%29+-+Guia+para+alegar+preguntas+de+las+pruebas+selectivas.pdf/ca7ddf01-ce88-02b6-da09-6e5f5585fb50?t=1797235678084",
+      "label": "(14.12.2026) - Guia para alegar preguntas de las pruebas selectivas",
+      "t": "1797235678084",
+      "uuid": "ca7ddf01-ce88-02b6-da09-6e5f5585fb50"
+    },
+    "/documents/20124/55031380/(14.12.2026)+-+Plantillas+correctoras+y+cuadernillos+de+examen.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/%2814.12.2026%29+-+Plantillas+correctoras+y+cuadernillos+de+examen.pdf/2bb97dca-2372-7f8a-428d-4cfbaac26d1d?t=1797235633429",
+      "label": "(14.12.2026) - Plantillas correctoras y cuadernillos de examen",
+      "t": "1797235633429",
+      "uuid": "2bb97dca-2372-7f8a-428d-4cfbaac26d1d"
+    },
+    "/documents/20124/55031380/01+Ley+05_2014+de+Seguridad+Privada.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/01+Ley+05_2014+de+Seguridad+Privada.pdf/e893862b-a69d-b5a3-42e2-f892c5bf11f3?t=1790768274697",
+      "label": "01 Ley 05_2014 de Seguridad Privada",
+      "t": "1790768274697",
+      "uuid": "e893862b-a69d-b5a3-42e2-f892c5bf11f3"
+    },
+    "/documents/20124/55031380/01+Manual+Conceptos+Básicos+de+Estaciones+de+Viajeros.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/01+Manual+Conceptos+B%C3%A1sicos+de+Estaciones+de+Viajeros.pdf/754edeba-0309-8b90-8efe-f1a30d592045?t=1790768276262",
+      "label": "01 Manual Conceptos Básicos de Estaciones de Viajeros",
+      "t": "1790768276262",
+      "uuid": "754edeba-0309-8b90-8efe-f1a30d592045"
+    },
+    "/documents/20124/55031380/01+RD+346_2011,+de+11+de+marzo+RTEL.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/01+RD+346_2011%2C+de+11+de+marzo+RTEL.pdf/3193fbb8-641f-884f-f6b7-156d26203ee7?t=1790768277882",
+      "label": "01 RD 346_2011, de 11 de marzo RTEL",
+      "t": "1790768277882",
+      "uuid": "3193fbb8-641f-884f-f6b7-156d26203ee7"
+    },
+    "/documents/20124/55031380/01+RD+842_2002,+Reglamento+electrotécnico+para+baja+tensión.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/01+RD+842_2002%2C+Reglamento+electrot%C3%A9cnico+para+baja+tensi%C3%B3n.pdf/1b0c6e8d-e22e-1262-50db-7d4ef9ad4163?t=1790768280260",
+      "label": "01 RD 842_2002, Reglamento electrotécnico para baja tensión",
+      "t": "1790768280260",
+      "uuid": "1b0c6e8d-e22e-1262-50db-7d4ef9ad4163"
+    },
+    "/documents/20124/55031380/01+Reglamento+de+Circulación+Ferroviaria+(RCF)+Libro+1.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/01+Reglamento+de+Circulaci%C3%B3n+Ferroviaria+%28RCF%29+Libro+1.pdf/ca1f03aa-32b8-27a8-65ee-6d41c5717bf7?t=1790768281487",
+      "label": "01 Reglamento de Circulación Ferroviaria (RCF) Libro 1",
+      "t": "1790768281487",
+      "uuid": "ca1f03aa-32b8-27a8-65ee-6d41c5717bf7"
+    },
+    "/documents/20124/55031380/01+Reglamento+de+Circulación+Ferroviaria+(RCF)+Libros+1+y+2.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/01+Reglamento+de+Circulaci%C3%B3n+Ferroviaria+%28RCF%29+Libros+1+y+2.pdf/7da0d902-5041-7751-ac4d-b0a902e3adf8?t=1790768282888",
+      "label": "01 Reglamento de Circulación Ferroviaria (RCF) Libros 1 y 2",
+      "t": "1790768282888",
+      "uuid": "7da0d902-5041-7751-ac4d-b0a902e3adf8"
+    },
+    "/documents/20124/55031380/01+Resumen+Ley+9_2017+de+Contratos+del+Sector+Público.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/01+Resumen+Ley+9_2017+de+Contratos+del+Sector+P%C3%BAblico.pdf/2a3101bd-9479-1189-81a7-69984e3f2edd?t=1790768284112",
+      "label": "01 Resumen Ley 9_2017 de Contratos del Sector Público",
+      "t": "1790768284112",
+      "uuid": "2a3101bd-9479-1189-81a7-69984e3f2edd"
+    },
+    "/documents/20124/55031380/02+Compatibilidad+electromagnética+y+seguridad+en+los+ferrocarriles.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/02+Compatibilidad+electromagn%C3%A9tica+y+seguridad+en+los+ferrocarriles.pdf/66b0c76b-4910-3415-fd83-0672ec9a3068?t=1790768284932",
+      "label": "02 Compatibilidad electromagnética y seguridad en los ferrocarriles",
+      "t": "1790768284932",
+      "uuid": "66b0c76b-4910-3415-fd83-0672ec9a3068"
+    },
+    "/documents/20124/55031380/02+Facturación+Electrónica+en+Adif.+Tramitación+Administrativa+de+facturas+en+formato+electrónico.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/02+Facturaci%C3%B3n+Electr%C3%B3nica+en+Adif.+Tramitaci%C3%B3n+Administrativa+de+facturas+en+formato+electr%C3%B3nico.pdf/d9dc3186-a33a-8d4a-099e-acddfc1256f5?t=1790768286033",
+      "label": "02 Facturación Electrónica en Adif. Tramitación Administrativa de facturas en formato electrónico",
+      "t": "1790768286033",
+      "uuid": "d9dc3186-a33a-8d4a-099e-acddfc1256f5"
+    },
+    "/documents/20124/55031380/02+Manual+Atencion+Cliente.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/02+Manual+Atencion+Cliente.pdf/8efa0fce-5a48-4e60-6e3e-3d98883d94e5?t=1790768286744",
+      "label": "02 Manual Atencion Cliente",
+      "t": "1790768286744",
+      "uuid": "8efa0fce-5a48-4e60-6e3e-3d98883d94e5"
+    },
+    "/documents/20124/55031380/02+NAV+3-4-3.0+Montaje+de+Vía+en+Balasto.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/02+NAV+3-4-3.0+Montaje+de+V%C3%ADa+en+Balasto.pdf/441cbbc8-05b2-f4cc-d05e-b75d14831ba7?t=1790768290140",
+      "label": "02 NAV 3-4-3.0 Montaje de Vía en Balasto",
+      "t": "1790768290140",
+      "uuid": "441cbbc8-05b2-f4cc-d05e-b75d14831ba7"
+    },
+    "/documents/20124/55031380/02+Orden+FOM-2872-2010+Titulos+habilitantes+y+regimen+centros+homologados.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/02+Orden+FOM-2872-2010+Titulos+habilitantes+y+regimen+centros+homologados.pdf/b1380dd3-1f43-095e-f1ce-c0968cfe946e?t=1790768293866",
+      "label": "02 Orden FOM-2872-2010 Titulos habilitantes y regimen centros homologados",
+      "t": "1790768293866",
+      "uuid": "b1380dd3-1f43-095e-f1ce-c0968cfe946e"
+    },
+    "/documents/20124/55031380/02+Orden+INT_316_2011+Sistemas+Alarmas.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/02+Orden+INT_316_2011+Sistemas+Alarmas.pdf/e176e7da-c084-dcfa-72f4-2aeec4a38b2b?t=1790768295533",
+      "label": "02 Orden INT_316_2011 Sistemas Alarmas",
+      "t": "1790768295533",
+      "uuid": "e176e7da-c084-dcfa-72f4-2aeec4a38b2b"
+    },
+    "/documents/20124/55031380/02+RD+223_2008,+de+15+de+febrero+RLAT.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/02+RD+223_2008%2C+de+15+de+febrero+RLAT.pdf/222be74b-aab9-f00d-7083-33aeb685449c?t=1790768297333",
+      "label": "02 RD 223_2008, de 15 de febrero RLAT",
+      "t": "1790768297333",
+      "uuid": "222be74b-aab9-f00d-7083-33aeb685449c"
+    },
+    "/documents/20124/55031380/03+Ley+8_2011+Proteccion+Infraestructuras+Criticas.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/03+Ley+8_2011+Proteccion+Infraestructuras+Criticas.pdf/56fbd1a3-4b6d-6f88-fd31-c83e9edd2c14?t=1790768298985",
+      "label": "03 Ley 8_2011 Proteccion Infraestructuras Criticas",
+      "t": "1790768298985",
+      "uuid": "56fbd1a3-4b6d-6f88-fd31-c83e9edd2c14"
+    },
+    "/documents/20124/55031380/03+Manual+Servicios+Básicos+en+una+Estación.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/03+Manual+Servicios+B%C3%A1sicos+en+una+Estaci%C3%B3n.pdf/52a80aa0-5a7f-b270-dc2f-89e24ec796c4?t=1790768300044",
+      "label": "03 Manual Servicios Básicos en una Estación",
+      "t": "1790768300044",
+      "uuid": "52a80aa0-5a7f-b270-dc2f-89e24ec796c4"
+    },
+    "/documents/20124/55031380/03+Ofimática.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/03+Ofim%C3%A1tica.pdf/5c80f5c2-b869-9900-fe0c-188d7176c213?t=1790768300763",
+      "label": "03 Ofimática",
+      "t": "1790768300763",
+      "uuid": "5c80f5c2-b869-9900-fe0c-188d7176c213"
+    },
+    "/documents/20124/55031380/03+Real+Decreto+337_2014,+de+9+de+mayo+RAT.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/03+Real+Decreto+337_2014%2C+de+9+de+mayo+RAT.pdf/25e10330-1423-b4c6-2761-ac904302fe8b?t=1790768301674",
+      "label": "03 Real Decreto 337_2014, de 9 de mayo RAT",
+      "t": "1790768301674",
+      "uuid": "25e10330-1423-b4c6-2761-ac904302fe8b"
+    },
+    "/documents/20124/55031380/03+Reglamento+de+Circulación+Ferroviaria+(RCF)+Libro+1.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/03+Reglamento+de+Circulaci%C3%B3n+Ferroviaria+%28RCF%29+Libro+1.pdf/5de77381-c63e-e333-5f65-09eed7785e0b?t=1790768302910",
+      "label": "03 Reglamento de Circulación Ferroviaria (RCF) Libro 1",
+      "t": "1790768302910",
+      "uuid": "5de77381-c63e-e333-5f65-09eed7785e0b"
+    },
+    "/documents/20124/55031380/03+Resolución+8-2022+Cartelones+Adicionales+al+RCF.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/03+Resoluci%C3%B3n+8-2022+Cartelones+Adicionales+al+RCF.pdf/8a7a7a3e-71d1-67b0-316b-087c71583de4?t=1790768303899",
+      "label": "03 Resolución 8-2022 Cartelones Adicionales al RCF",
+      "t": "1790768303899",
+      "uuid": "8a7a7a3e-71d1-67b0-316b-087c71583de4"
+    },
+    "/documents/20124/55031380/03.+NAV+7_1_4.2+Actuaciones+en+superestructura+de+vía+existente.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/03.+NAV+7_1_4.2+Actuaciones+en+superestructura+de+v%C3%ADa+existente.pdf/d75d03aa-a1b1-7338-adde-17e9736ba4e6?t=1790768348550",
+      "label": "03. NAV 7_1_4.2 Actuaciones en superestructura de vía existente",
+      "t": "1790768348550",
+      "uuid": "d75d03aa-a1b1-7338-adde-17e9736ba4e6"
+    },
+    "/documents/20124/55031380/04+Estudio+de+Calidad+de+la+Energía.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/04+Estudio+de+Calidad+de+la+Energ%C3%ADa.pdf/563c28a9-a934-ab40-d06c-57ef597b11ab?t=1790768320979",
+      "label": "04 Estudio de Calidad de la Energía",
+      "t": "1790768320979",
+      "uuid": "563c28a9-a934-ab40-d06c-57ef597b11ab"
+    },
+    "/documents/20124/55031380/04+Manual+Explotación+y+mantenimiento+de+Estaciones+de+Viajeros.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/04+Manual+Explotaci%C3%B3n+y+mantenimiento+de+Estaciones+de+Viajeros.pdf/4822ffd0-9996-7743-7f30-422c5aaaa379?t=1790768375727",
+      "label": "04 Manual Explotación y mantenimiento de Estaciones de Viajeros",
+      "t": "1790768375727",
+      "uuid": "4822ffd0-9996-7743-7f30-422c5aaaa379"
+    },
+    "/documents/20124/55031380/04+RD+2_2015,+Estatuto+de+los+trabajadores.+Preámbulo,+Capítulos+I+y+II+del+Título+I.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/04+RD+2_2015%2C+Estatuto+de+los+trabajadores.+Pre%C3%A1mbulo%2C+Cap%C3%ADtulos+I+y+II+del+T%C3%ADtulo+I.pdf/7f3c21ba-3573-c0bd-1a36-1d824eefc5bd?t=1790768376483",
+      "label": "04 RD 2_2015, Estatuto de los trabajadores. Preámbulo, Capítulos I y II del Título I",
+      "t": "1790768376483",
+      "uuid": "7f3c21ba-3573-c0bd-1a36-1d824eefc5bd"
+    },
+    "/documents/20124/55031380/04+RD+704_2011+Reglamento+Proteccion+Infraestructuras+Criticas.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/04+RD+704_2011+Reglamento+Proteccion+Infraestructuras+Criticas.pdf/bc2a7793-5792-948f-9a00-1231e2c9e1b7?t=1790768377098",
+      "label": "04 RD 704_2011 Reglamento Proteccion Infraestructuras Criticas",
+      "t": "1790768377098",
+      "uuid": "bc2a7793-5792-948f-9a00-1231e2c9e1b7"
+    },
+    "/documents/20124/55031380/04.+NAV+3_3_2.1+Soldadura+aluminotérmica+de+carriles.+Ejecución+y+recepción+de+soldaduras.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/04.+NAV+3_3_2.1+Soldadura+aluminot%C3%A9rmica+de+carriles.+Ejecuci%C3%B3n+y+recepci%C3%B3n+de+soldaduras.pdf/ed004e9a-2d5c-ae24-e63c-942b529f292b?t=1790768377811",
+      "label": "04. NAV 3_3_2.1 Soldadura aluminotérmica de carriles. Ejecución y recepción de soldaduras",
+      "t": "1790768377811",
+      "uuid": "ed004e9a-2d5c-ae24-e63c-942b529f292b"
+    },
+    "/documents/20124/55031380/05+Ley+6_2020,+reguladora+de+determinados+aspectos+de+los+servicios+electrónicos+de+confianza.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/05+Ley+6_2020%2C+reguladora+de+determinados+aspectos+de+los+servicios+electr%C3%B3nicos+de+confianza.pdf/d759ea3f-43c0-a81f-6059-dc3f69d3ce76?t=1790768380018",
+      "label": "05 Ley 6_2020, reguladora de determinados aspectos de los servicios electrónicos de confianza",
+      "t": "1790768380018",
+      "uuid": "d759ea3f-43c0-a81f-6059-dc3f69d3ce76"
+    },
+    "/documents/20124/55031380/05+RD+393_2007+Norma+Basica+AutoProteccion.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/05+RD+393_2007+Norma+Basica+AutoProteccion.pdf/90e37ad0-d3a1-e504-0a8a-c75c20b4a011?t=1790768380586",
+      "label": "05 RD 393_2007 Norma Basica AutoProteccion",
+      "t": "1790768380586",
+      "uuid": "90e37ad0-d3a1-e504-0a8a-c75c20b4a011"
+    },
+    "/documents/20124/55031380/05+Reglamento+de+Circulación+Ferroviaria+(RCF)+Libro+1.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/05+Reglamento+de+Circulaci%C3%B3n+Ferroviaria+%28RCF%29+Libro+1.pdf/891ea6bf-8dd8-72a3-5379-bea4f3f0bcaa?t=1790768381211",
+      "label": "05 Reglamento de Circulación Ferroviaria (RCF) Libro 1",
+      "t": "1790768381211",
+      "uuid": "891ea6bf-8dd8-72a3-5379-bea4f3f0bcaa"
+    },
+    "/documents/20124/55031380/05+Servicio+Adif+Acerca+de+asistencia+a+personas+con+discapacidad.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/05+Servicio+Adif+Acerca+de+asistencia+a+personas+con+discapacidad.pdf/21c2fc38-e37d-5955-7133-ccd3719edcde?t=1790768381983",
+      "label": "05 Servicio Adif Acerca de asistencia a personas con discapacidad",
+      "t": "1790768381983",
+      "uuid": "21c2fc38-e37d-5955-7133-ccd3719edcde"
+    },
+    "/documents/20124/55031380/05.+NAV+7-1-0.7+Diseño+y+montaje+de+vía+sin+balasto+para+obra+nueva.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/05.+NAV+7-1-0.7+Dise%C3%B1o+y+montaje+de+v%C3%ADa+sin+balasto+para+obra+nueva.pdf/133189f3-e21e-0c5a-a631-c0c656f2b54b?t=1790768383501",
+      "label": "05. NAV 7-1-0.7 Diseño y montaje de vía sin balasto para obra nueva",
+      "t": "1790768383501",
+      "uuid": "133189f3-e21e-0c5a-a631-c0c656f2b54b"
+    },
+    "/documents/20124/55031380/06+Atención,+Seguridad+y+Accesibilidad+de+las+Personas+con+Discapacidad.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/06+Atenci%C3%B3n%2C+Seguridad+y+Accesibilidad+de+las+Personas+con+Discapacidad.pdf/b9840719-35b7-6f3a-cbe8-b6cdaed2f7a0?t=1790768268089",
+      "label": "06 Atención, Seguridad y Accesibilidad de las Personas con Discapacidad",
+      "t": "1790768268089",
+      "uuid": "b9840719-35b7-6f3a-cbe8-b6cdaed2f7a0"
+    },
+    "/documents/20124/55031380/06+RD+524_2023+Norma+Básica+de+Proteccion+Civil.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/06+RD+524_2023+Norma+B%C3%A1sica+de+Proteccion+Civil.pdf/fdc71170-dd71-88e4-5846-b2bcc05c6b84?t=1790768268813",
+      "label": "06 RD 524_2023 Norma Básica de Proteccion Civil",
+      "t": "1790768268813",
+      "uuid": "fdc71170-dd71-88e4-5846-b2bcc05c6b84"
+    },
+    "/documents/20124/55031380/06.+NAV+7-1-6.0+Requisitos+de+la+maquinaria+pesada+de+vía.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/06.+NAV+7-1-6.0+Requisitos+de+la+maquinaria+pesada+de+v%C3%ADa.pdf/43788be3-2824-f3c4-ed63-37dbf8ac1d1c?t=1790768270642",
+      "label": "06. NAV 7-1-6.0 Requisitos de la maquinaria pesada de vía",
+      "t": "1790768270642",
+      "uuid": "43788be3-2824-f3c4-ed63-37dbf8ac1d1c"
+    },
+    "/documents/20124/55031380/07+Ofimática.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/07+Ofim%C3%A1tica.pdf/2728ec2a-d710-175a-299e-74a8a5314cae?t=1790768271812",
+      "label": "07 Ofimática",
+      "t": "1790768271812",
+      "uuid": "2728ec2a-d710-175a-299e-74a8a5314cae"
+    },
+    "/documents/20124/55031380/07+RD+513_2017,+de+22+de+mayo,+Inst.+Protec.+Incendios.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/07+RD+513_2017%2C+de+22+de+mayo%2C+Inst.+Protec.+Incendios.pdf/59d6e156-8e99-c0e9-a00e-303017ecf25f?t=1790768272456",
+      "label": "07 RD 513_2017, de 22 de mayo, Inst. Protec. Incendios",
+      "t": "1790768272456",
+      "uuid": "59d6e156-8e99-c0e9-a00e-303017ecf25f"
+    },
+    "/documents/20124/55031380/1.+Ley+Orgánica+3_2007,+de+22+de+marzo,+para+la+igualdad+efectiva+de+mujeres+y+hombres.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/1.+Ley+Org%C3%A1nica+3_2007%2C+de+22+de+marzo%2C+para+la+igualdad+efectiva+de+mujeres+y+hombres.pdf/cd8d0c61-a1b0-e86b-c381-b6b6bb5c0b5c?t=1790766642399",
+      "label": "1. Ley Orgánica 3_2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres",
+      "t": "1790766642399",
+      "uuid": "cd8d0c61-a1b0-e86b-c381-b6b6bb5c0b5c"
+    },
+    "/documents/20124/55031380/2.++Ley+31_1995,+de+8+de+noviembre,+de+Prevención+de+Riesgos+Laborales.+Exposición+motivos+y+cap.I,+III+y+V.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/2.++Ley+31_1995%2C+de+8+de+noviembre%2C+de+Prevenci%C3%B3n+de+Riesgos+Laborales.+Exposici%C3%B3n+motivos+y+cap.I%2C+III+y+V.pdf/6a781aad-ccff-882f-4e7d-7758374b2133?t=1790766641264",
+      "label": "2.  Ley 31_1995, de 8 de noviembre, de Prevención de Riesgos Laborales. Exposición motivos y cap.I, III y V",
+      "t": "1790766641264",
+      "uuid": "6a781aad-ccff-882f-4e7d-7758374b2133"
+    },
+    "/documents/20124/55031380/3.+RD+2395_2004,+de+30+de+diciembre,+por+el+que+se+aprueba+el+Estatuto+de+la+entidad+pública+empresarial+ADIF.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/3.+RD+2395_2004%2C+de+30+de+diciembre%2C+por+el+que+se+aprueba+el+Estatuto+de+la+entidad+p%C3%BAblica+empresarial+ADIF.pdf/9ecf4446-0745-66b7-c457-7159100c255b?t=1790766640477",
+      "label": "3. RD 2395_2004, de 30 de diciembre, por el que se aprueba el Estatuto de la entidad pública empresarial ADIF",
+      "t": "1790766640477",
+      "uuid": "9ecf4446-0745-66b7-c457-7159100c255b"
+    },
+    "/documents/20124/55031380/4.+Declaración+sobre+la+Red+Adif+2027.+Capítulos+I+y+II.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/4.+Declaraci%C3%B3n+sobre+la+Red+Adif+2027.+Cap%C3%ADtulos+I+y+II.pdf/4a6acc23-e409-9dd8-ad1e-305d7f6e7b01?t=1790767357776",
+      "label": "4. Declaración sobre la Red Adif 2027. Capítulos I y II",
+      "t": "1790767357776",
+      "uuid": "4a6acc23-e409-9dd8-ad1e-305d7f6e7b01"
+    },
+    "/documents/20124/55031380/5.+Ley+5_2015+del+Estatuto+Basico+del+Empleado+Publico.+Capitulo+VI+(Tit.+III)+Deberes+de+los+empleados+publicos.+Codigo+de+conducta.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/5.+Ley+5_2015+del+Estatuto+Basico+del+Empleado+Publico.+Capitulo+VI+%28Tit.+III%29+Deberes+de+los+empleados+publicos.+Codigo+de+conducta.pdf/4e92d690-5354-80f7-f033-a48bcc8483ca?t=1790766644066",
+      "label": "5. Ley 5_2015 del Estatuto Basico del Empleado Publico. Capitulo VI (Tit. III) Deberes de los empleados publicos. Codigo de conducta",
+      "t": "1790766644066",
+      "uuid": "4e92d690-5354-80f7-f033-a48bcc8483ca"
+    },
+    "/documents/20124/55031380/6.+Ley+53_1984+Incompatibilidades+del+personal+de+las+AAPP.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/6.+Ley+53_1984+Incompatibilidades+del+personal+de+las+AAPP.pdf/bb0a7cd8-ddf2-4a4a-bd0a-2d015fdab70b?t=1790766643468",
+      "label": "6. Ley 53_1984 Incompatibilidades del personal de las AAPP",
+      "t": "1790766643468",
+      "uuid": "bb0a7cd8-ddf2-4a4a-bd0a-2d015fdab70b"
+    },
+    "/documents/20124/55031380/Bases+Personal+Operativo+OEP+2026_FE.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/Bases+Personal+Operativo+OEP+2026_FE.pdf/b548b3ce-2fac-7b1b-52ef-486b86168025?t=1784013840262",
+      "label": "Bases Personal Operativo OEP 2026_FE",
+      "t": "1784013840262",
+      "uuid": "b548b3ce-2fac-7b1b-52ef-486b86168025"
+    },
+    "/documents/20124/55031380/Instrucciones+para+formalizar+la+inscripción+PNI26+01.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/Instrucciones+para+formalizar+la+inscripci%C3%B3n+PNI26%2B01.pdf/f99c019c-92cd-2da1-d5a5-98367b72edb7?t=1783940162781",
+      "label": "Instrucciones para formalizar la inscripción PNI26 01",
+      "t": "1783940162781",
+      "uuid": "f99c019c-92cd-2da1-d5a5-98367b72edb7"
+    },
+    "/documents/20124/55031380/Preguntas+más+frecuentes+(FAQ)+PNI26+01.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/Preguntas+m%C3%A1s+frecuentes+%28FAQ%29+PNI26%2B01.pdf/27897f33-0f56-e614-b166-cd29be148a25?t=1783940111248",
+      "label": "Preguntas más frecuentes (FAQ) PNI26 01",
+      "t": "1783940111248",
+      "uuid": "27897f33-0f56-e614-b166-cd29be148a25"
+    },
+    "/documents/20124/55031380/Resolución+distribución+plazas+Adif+OEP+2026_FE.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/Resoluci%C3%B3n+distribuci%C3%B3n+plazas+Adif+OEP+2026_FE.pdf/d359a971-a763-ea8f-bbf6-71bc334e46fd?t=1784013875002",
+      "label": "Resolución distribución plazas Adif OEP 2026_FE",
+      "t": "1784013875002",
+      "uuid": "d359a971-a763-ea8f-bbf6-71bc334e46fd"
+    },
+    "/documents/20124/55031380/Temario+Maquinista+de+Entrada.pdf": {
+      "href": "https://www.adif.es/documents/20124/55031380/Temario+Maquinista+de+Entrada.pdf/d7d129b5-c840-bb2d-bafb-bbd6eb46937b?t=1790768273241",
+      "label": "Temario Maquinista de Entrada",
+      "t": "1790768273241",
+      "uuid": "d7d129b5-c840-bb2d-bafb-bbd6eb46937b"
+    }
   },
-  "/documents/20124/55031380/(10.11.2026)+-+Normas,+Composición+e+Instrucciones+hoja+de+respuesta.+Horarios+y+Facultades.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/%2810.11.2026%29+-+Normas%2C+Composici%C3%B3n+e+Instrucciones+hoja+de+respuesta.+Horarios+y+Facultades.pdf/cba86696-d791-749e-7cfe-365740c01cdd?t=1794331289150",
-   "label": "(10.11.2026) - Normas, Composición e Instrucciones hoja de respuesta. Horarios y Facultades",
-   "t": "1794331289150"
-  },
-  "/documents/20124/55031380/(14.09.2026)-+Relación+provisional+de+personas+admitidas+y+excluidas.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/%2814.09.2026%29-+Relaci%C3%B3n+provisional+de+personas+admitidas+y+excluidas.pdf/cf963184-6789-5d78-e26c-a007b5f0e0d1?t=1789374184445",
-   "label": "(14.09.2026)- Relación provisional de personas admitidas y excluidas",
-   "t": "1789374184445"
-  },
-  "/documents/20124/55031380/(14.10.2026)+-+Fecha+de+examen,+distribución+general+por+sede+y+relación+definitiva+de+personas+admitidas+y+excluidas.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/%2814.10.2026%29+-+Fecha+de+examen%2C+distribuci%C3%B3n+general+por+sede+y+relaci%C3%B3n+definitiva+de+personas+admitidas+y+excluidas.pdf/e897a84d-1484-8cb7-eefa-4920cc233ffc?t=1791985986284",
-   "label": "(14.10.2026) - Fecha de examen, distribución general por sede y relación definitiva de personas admitidas y excluidas",
-   "t": "1791985986284"
-  },
-  "/documents/20124/55031380/(14.12.2026)+-+Guia+para+alegar+preguntas+de+las+pruebas+selectivas.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/%2814.12.2026%29+-+Guia+para+alegar+preguntas+de+las+pruebas+selectivas.pdf/ca7ddf01-ce88-02b6-da09-6e5f5585fb50?t=1797235678084",
-   "label": "(14.12.2026) - Guia para alegar preguntas de las pruebas selectivas",
-   "t": "1797235678084"
-  },
-  "/documents/20124/55031380/(14.12.2026)+-+Plantillas+correctoras+y+cuadernillos+de+examen.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/%2814.12.2026%29+-+Plantillas+correctoras+y+cuadernillos+de+examen.pdf/2bb97dca-2372-7f8a-428d-4cfbaac26d1d?t=1797235633429",
-   "label": "(14.12.2026) - Plantillas correctoras y cuadernillos de examen",
-   "t": "1797235633429"
-  },
-  "/documents/20124/55031380/01+Ley+05_2014+de+Seguridad+Privada.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/01+Ley+05_2014+de+Seguridad+Privada.pdf/e893862b-a69d-b5a3-42e2-f892c5bf11f3?t=1790768274697",
-   "label": "01 Ley 05_2014 de Seguridad Privada",
-   "t": "1790768274697"
-  },
-  "/documents/20124/55031380/01+Manual+Conceptos+Básicos+de+Estaciones+de+Viajeros.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/01+Manual+Conceptos+B%C3%A1sicos+de+Estaciones+de+Viajeros.pdf/754edeba-0309-8b90-8efe-f1a30d592045?t=1790768276262",
-   "label": "01 Manual Conceptos Básicos de Estaciones de Viajeros",
-   "t": "1790768276262"
-  },
-  "/documents/20124/55031380/01+RD+346_2011,+de+11+de+marzo+RTEL.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/01+RD+346_2011%2C+de+11+de+marzo+RTEL.pdf/3193fbb8-641f-884f-f6b7-156d26203ee7?t=1790768277882",
-   "label": "01 RD 346_2011, de 11 de marzo RTEL",
-   "t": "1790768277882"
-  },
-  "/documents/20124/55031380/01+RD+842_2002,+Reglamento+electrotécnico+para+baja+tensión.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/01+RD+842_2002%2C+Reglamento+electrot%C3%A9cnico+para+baja+tensi%C3%B3n.pdf/1b0c6e8d-e22e-1262-50db-7d4ef9ad4163?t=1790768280260",
-   "label": "01 RD 842_2002, Reglamento electrotécnico para baja tensión",
-   "t": "1790768280260"
-  },
-  "/documents/20124/55031380/01+Reglamento+de+Circulación+Ferroviaria+(RCF)+Libro+1.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/01+Reglamento+de+Circulaci%C3%B3n+Ferroviaria+%28RCF%29+Libro+1.pdf/ca1f03aa-32b8-27a8-65ee-6d41c5717bf7?t=1790768281487",
-   "label": "01 Reglamento de Circulación Ferroviaria (RCF) Libro 1",
-   "t": "1790768281487"
-  },
-  "/documents/20124/55031380/01+Reglamento+de+Circulación+Ferroviaria+(RCF)+Libros+1+y+2.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/01+Reglamento+de+Circulaci%C3%B3n+Ferroviaria+%28RCF%29+Libros+1+y+2.pdf/7da0d902-5041-7751-ac4d-b0a902e3adf8?t=1790768282888",
-   "label": "01 Reglamento de Circulación Ferroviaria (RCF) Libros 1 y 2",
-   "t": "1790768282888"
-  },
-  "/documents/20124/55031380/01+Resumen+Ley+9_2017+de+Contratos+del+Sector+Público.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/01+Resumen+Ley+9_2017+de+Contratos+del+Sector+P%C3%BAblico.pdf/2a3101bd-9479-1189-81a7-69984e3f2edd?t=1790768284112",
-   "label": "01 Resumen Ley 9_2017 de Contratos del Sector Público",
-   "t": "1790768284112"
-  },
-  "/documents/20124/55031380/02+Compatibilidad+electromagnética+y+seguridad+en+los+ferrocarriles.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/02+Compatibilidad+electromagn%C3%A9tica+y+seguridad+en+los+ferrocarriles.pdf/66b0c76b-4910-3415-fd83-0672ec9a3068?t=1790768284932",
-   "label": "02 Compatibilidad electromagnética y seguridad en los ferrocarriles",
-   "t": "1790768284932"
-  },
-  "/documents/20124/55031380/02+Facturación+Electrónica+en+Adif.+Tramitación+Administrativa+de+facturas+en+formato+electrónico.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/02+Facturaci%C3%B3n+Electr%C3%B3nica+en+Adif.+Tramitaci%C3%B3n+Administrativa+de+facturas+en+formato+electr%C3%B3nico.pdf/d9dc3186-a33a-8d4a-099e-acddfc1256f5?t=1790768286033",
-   "label": "02 Facturación Electrónica en Adif. Tramitación Administrativa de facturas en formato electrónico",
-   "t": "1790768286033"
-  },
-  "/documents/20124/55031380/02+Manual+Atencion+Cliente.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/02+Manual+Atencion+Cliente.pdf/8efa0fce-5a48-4e60-6e3e-3d98883d94e5?t=1790768286744",
-   "label": "02 Manual Atencion Cliente",
-   "t": "1790768286744"
-  },
-  "/documents/20124/55031380/02+NAV+3-4-3.0+Montaje+de+Vía+en+Balasto.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/02+NAV+3-4-3.0+Montaje+de+V%C3%ADa+en+Balasto.pdf/441cbbc8-05b2-f4cc-d05e-b75d14831ba7?t=1790768290140",
-   "label": "02 NAV 3-4-3.0 Montaje de Vía en Balasto",
-   "t": "1790768290140"
-  },
-  "/documents/20124/55031380/02+Orden+FOM-2872-2010+Titulos+habilitantes+y+regimen+centros+homologados.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/02+Orden+FOM-2872-2010+Titulos+habilitantes+y+regimen+centros+homologados.pdf/b1380dd3-1f43-095e-f1ce-c0968cfe946e?t=1790768293866",
-   "label": "02 Orden FOM-2872-2010 Titulos habilitantes y regimen centros homologados",
-   "t": "1790768293866"
-  },
-  "/documents/20124/55031380/02+Orden+INT_316_2011+Sistemas+Alarmas.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/02+Orden+INT_316_2011+Sistemas+Alarmas.pdf/e176e7da-c084-dcfa-72f4-2aeec4a38b2b?t=1790768295533",
-   "label": "02 Orden INT_316_2011 Sistemas Alarmas",
-   "t": "1790768295533"
-  },
-  "/documents/20124/55031380/02+RD+223_2008,+de+15+de+febrero+RLAT.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/02+RD+223_2008%2C+de+15+de+febrero+RLAT.pdf/222be74b-aab9-f00d-7083-33aeb685449c?t=1790768297333",
-   "label": "02 RD 223_2008, de 15 de febrero RLAT",
-   "t": "1790768297333"
-  },
-  "/documents/20124/55031380/03+Ley+8_2011+Proteccion+Infraestructuras+Criticas.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/03+Ley+8_2011+Proteccion+Infraestructuras+Criticas.pdf/56fbd1a3-4b6d-6f88-fd31-c83e9edd2c14?t=1790768298985",
-   "label": "03 Ley 8_2011 Proteccion Infraestructuras Criticas",
-   "t": "1790768298985"
-  },
-  "/documents/20124/55031380/03+Manual+Servicios+Básicos+en+una+Estación.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/03+Manual+Servicios+B%C3%A1sicos+en+una+Estaci%C3%B3n.pdf/52a80aa0-5a7f-b270-dc2f-89e24ec796c4?t=1790768300044",
-   "label": "03 Manual Servicios Básicos en una Estación",
-   "t": "1790768300044"
-  },
-  "/documents/20124/55031380/03+Ofimática.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/03+Ofim%C3%A1tica.pdf/5c80f5c2-b869-9900-fe0c-188d7176c213?t=1790768300763",
-   "label": "03 Ofimática",
-   "t": "1790768300763"
-  },
-  "/documents/20124/55031380/03+Real+Decreto+337_2014,+de+9+de+mayo+RAT.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/03+Real+Decreto+337_2014%2C+de+9+de+mayo+RAT.pdf/25e10330-1423-b4c6-2761-ac904302fe8b?t=1790768301674",
-   "label": "03 Real Decreto 337_2014, de 9 de mayo RAT",
-   "t": "1790768301674"
-  },
-  "/documents/20124/55031380/03+Reglamento+de+Circulación+Ferroviaria+(RCF)+Libro+1.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/03+Reglamento+de+Circulaci%C3%B3n+Ferroviaria+%28RCF%29+Libro+1.pdf/5de77381-c63e-e333-5f65-09eed7785e0b?t=1790768302910",
-   "label": "03 Reglamento de Circulación Ferroviaria (RCF) Libro 1",
-   "t": "1790768302910"
-  },
-  "/documents/20124/55031380/03+Resolución+8-2022+Cartelones+Adicionales+al+RCF.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/03+Resoluci%C3%B3n+8-2022+Cartelones+Adicionales+al+RCF.pdf/8a7a7a3e-71d1-67b0-316b-087c71583de4?t=1790768303899",
-   "label": "03 Resolución 8-2022 Cartelones Adicionales al RCF",
-   "t": "1790768303899"
-  },
-  "/documents/20124/55031380/03.+NAV+7_1_4.2+Actuaciones+en+superestructura+de+vía+existente.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/03.+NAV+7_1_4.2+Actuaciones+en+superestructura+de+v%C3%ADa+existente.pdf/d75d03aa-a1b1-7338-adde-17e9736ba4e6?t=1790768348550",
-   "label": "03. NAV 7_1_4.2 Actuaciones en superestructura de vía existente",
-   "t": "1790768348550"
-  },
-  "/documents/20124/55031380/04+Estudio+de+Calidad+de+la+Energía.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/04+Estudio+de+Calidad+de+la+Energ%C3%ADa.pdf/563c28a9-a934-ab40-d06c-57ef597b11ab?t=1790768320979",
-   "label": "04 Estudio de Calidad de la Energía",
-   "t": "1790768320979"
-  },
-  "/documents/20124/55031380/04+Manual+Explotación+y+mantenimiento+de+Estaciones+de+Viajeros.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/04+Manual+Explotaci%C3%B3n+y+mantenimiento+de+Estaciones+de+Viajeros.pdf/4822ffd0-9996-7743-7f30-422c5aaaa379?t=1790768375727",
-   "label": "04 Manual Explotación y mantenimiento de Estaciones de Viajeros",
-   "t": "1790768375727"
-  },
-  "/documents/20124/55031380/04+RD+2_2015,+Estatuto+de+los+trabajadores.+Preámbulo,+Capítulos+I+y+II+del+Título+I.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/04+RD+2_2015%2C+Estatuto+de+los+trabajadores.+Pre%C3%A1mbulo%2C+Cap%C3%ADtulos+I+y+II+del+T%C3%ADtulo+I.pdf/7f3c21ba-3573-c0bd-1a36-1d824eefc5bd?t=1790768376483",
-   "label": "04 RD 2_2015, Estatuto de los trabajadores. Preámbulo, Capítulos I y II del Título I",
-   "t": "1790768376483"
-  },
-  "/documents/20124/55031380/04+RD+704_2011+Reglamento+Proteccion+Infraestructuras+Criticas.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/04+RD+704_2011+Reglamento+Proteccion+Infraestructuras+Criticas.pdf/bc2a7793-5792-948f-9a00-1231e2c9e1b7?t=1790768377098",
-   "label": "04 RD 704_2011 Reglamento Proteccion Infraestructuras Criticas",
-   "t": "1790768377098"
-  },
-  "/documents/20124/55031380/04.+NAV+3_3_2.1+Soldadura+aluminotérmica+de+carriles.+Ejecución+y+recepción+de+soldaduras.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/04.+NAV+3_3_2.1+Soldadura+aluminot%C3%A9rmica+de+carriles.+Ejecuci%C3%B3n+y+recepci%C3%B3n+de+soldaduras.pdf/ed004e9a-2d5c-ae24-e63c-942b529f292b?t=1790768377811",
-   "label": "04. NAV 3_3_2.1 Soldadura aluminotérmica de carriles. Ejecución y recepción de soldaduras",
-   "t": "1790768377811"
-  },
-  "/documents/20124/55031380/05+Ley+6_2020,+reguladora+de+determinados+aspectos+de+los+servicios+electrónicos+de+confianza.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/05+Ley+6_2020%2C+reguladora+de+determinados+aspectos+de+los+servicios+electr%C3%B3nicos+de+confianza.pdf/d759ea3f-43c0-a81f-6059-dc3f69d3ce76?t=1790768380018",
-   "label": "05 Ley 6_2020, reguladora de determinados aspectos de los servicios electrónicos de confianza",
-   "t": "1790768380018"
-  },
-  "/documents/20124/55031380/05+RD+393_2007+Norma+Basica+AutoProteccion.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/05+RD+393_2007+Norma+Basica+AutoProteccion.pdf/90e37ad0-d3a1-e504-0a8a-c75c20b4a011?t=1790768380586",
-   "label": "05 RD 393_2007 Norma Basica AutoProteccion",
-   "t": "1790768380586"
-  },
-  "/documents/20124/55031380/05+Reglamento+de+Circulación+Ferroviaria+(RCF)+Libro+1.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/05+Reglamento+de+Circulaci%C3%B3n+Ferroviaria+%28RCF%29+Libro+1.pdf/891ea6bf-8dd8-72a3-5379-bea4f3f0bcaa?t=1790768381211",
-   "label": "05 Reglamento de Circulación Ferroviaria (RCF) Libro 1",
-   "t": "1790768381211"
-  },
-  "/documents/20124/55031380/05+Servicio+Adif+Acerca+de+asistencia+a+personas+con+discapacidad.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/05+Servicio+Adif+Acerca+de+asistencia+a+personas+con+discapacidad.pdf/21c2fc38-e37d-5955-7133-ccd3719edcde?t=1790768381983",
-   "label": "05 Servicio Adif Acerca de asistencia a personas con discapacidad",
-   "t": "1790768381983"
-  },
-  "/documents/20124/55031380/05.+NAV+7-1-0.7+Diseño+y+montaje+de+vía+sin+balasto+para+obra+nueva.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/05.+NAV+7-1-0.7+Dise%C3%B1o+y+montaje+de+v%C3%ADa+sin+balasto+para+obra+nueva.pdf/133189f3-e21e-0c5a-a631-c0c656f2b54b?t=1790768383501",
-   "label": "05. NAV 7-1-0.7 Diseño y montaje de vía sin balasto para obra nueva",
-   "t": "1790768383501"
-  },
-  "/documents/20124/55031380/06+Atención,+Seguridad+y+Accesibilidad+de+las+Personas+con+Discapacidad.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/06+Atenci%C3%B3n%2C+Seguridad+y+Accesibilidad+de+las+Personas+con+Discapacidad.pdf/b9840719-35b7-6f3a-cbe8-b6cdaed2f7a0?t=1790768268089",
-   "label": "06 Atención, Seguridad y Accesibilidad de las Personas con Discapacidad",
-   "t": "1790768268089"
-  },
-  "/documents/20124/55031380/06+RD+524_2023+Norma+Básica+de+Proteccion+Civil.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/06+RD+524_2023+Norma+B%C3%A1sica+de+Proteccion+Civil.pdf/fdc71170-dd71-88e4-5846-b2bcc05c6b84?t=1790768268813",
-   "label": "06 RD 524_2023 Norma Básica de Proteccion Civil",
-   "t": "1790768268813"
-  },
-  "/documents/20124/55031380/06.+NAV+7-1-6.0+Requisitos+de+la+maquinaria+pesada+de+vía.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/06.+NAV+7-1-6.0+Requisitos+de+la+maquinaria+pesada+de+v%C3%ADa.pdf/43788be3-2824-f3c4-ed63-37dbf8ac1d1c?t=1790768270642",
-   "label": "06. NAV 7-1-6.0 Requisitos de la maquinaria pesada de vía",
-   "t": "1790768270642"
-  },
-  "/documents/20124/55031380/07+Ofimática.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/07+Ofim%C3%A1tica.pdf/2728ec2a-d710-175a-299e-74a8a5314cae?t=1790768271812",
-   "label": "07 Ofimática",
-   "t": "1790768271812"
-  },
-  "/documents/20124/55031380/07+RD+513_2017,+de+22+de+mayo,+Inst.+Protec.+Incendios.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/07+RD+513_2017%2C+de+22+de+mayo%2C+Inst.+Protec.+Incendios.pdf/59d6e156-8e99-c0e9-a00e-303017ecf25f?t=1790768272456",
-   "label": "07 RD 513_2017, de 22 de mayo, Inst. Protec. Incendios",
-   "t": "1790768272456"
-  },
-  "/documents/20124/55031380/1.+Ley+Orgánica+3_2007,+de+22+de+marzo,+para+la+igualdad+efectiva+de+mujeres+y+hombres.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/1.+Ley+Org%C3%A1nica+3_2007%2C+de+22+de+marzo%2C+para+la+igualdad+efectiva+de+mujeres+y+hombres.pdf/cd8d0c61-a1b0-e86b-c381-b6b6bb5c0b5c?t=1790766642399",
-   "label": "1. Ley Orgánica 3_2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres",
-   "t": "1790766642399"
-  },
-  "/documents/20124/55031380/2.++Ley+31_1995,+de+8+de+noviembre,+de+Prevención+de+Riesgos+Laborales.+Exposición+motivos+y+cap.I,+III+y+V.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/2.++Ley+31_1995%2C+de+8+de+noviembre%2C+de+Prevenci%C3%B3n+de+Riesgos+Laborales.+Exposici%C3%B3n+motivos+y+cap.I%2C+III+y+V.pdf/6a781aad-ccff-882f-4e7d-7758374b2133?t=1790766641264",
-   "label": "2.  Ley 31_1995, de 8 de noviembre, de Prevención de Riesgos Laborales. Exposición motivos y cap.I, III y V",
-   "t": "1790766641264"
-  },
-  "/documents/20124/55031380/3.+RD+2395_2004,+de+30+de+diciembre,+por+el+que+se+aprueba+el+Estatuto+de+la+entidad+pública+empresarial+ADIF.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/3.+RD+2395_2004%2C+de+30+de+diciembre%2C+por+el+que+se+aprueba+el+Estatuto+de+la+entidad+p%C3%BAblica+empresarial+ADIF.pdf/9ecf4446-0745-66b7-c457-7159100c255b?t=1790766640477",
-   "label": "3. RD 2395_2004, de 30 de diciembre, por el que se aprueba el Estatuto de la entidad pública empresarial ADIF",
-   "t": "1790766640477"
-  },
-  "/documents/20124/55031380/4.+Declaración+sobre+la+Red+Adif+2027.+Capítulos+I+y+II.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/4.+Declaraci%C3%B3n+sobre+la+Red+Adif+2027.+Cap%C3%ADtulos+I+y+II.pdf/4a6acc23-e409-9dd8-ad1e-305d7f6e7b01?t=1790767357776",
-   "label": "4. Declaración sobre la Red Adif 2027. Capítulos I y II",
-   "t": "1790767357776"
-  },
-  "/documents/20124/55031380/5.+Ley+5_2015+del+Estatuto+Basico+del+Empleado+Publico.+Capitulo+VI+(Tit.+III)+Deberes+de+los+empleados+publicos.+Codigo+de+conducta.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/5.+Ley+5_2015+del+Estatuto+Basico+del+Empleado+Publico.+Capitulo+VI+%28Tit.+III%29+Deberes+de+los+empleados+publicos.+Codigo+de+conducta.pdf/4e92d690-5354-80f7-f033-a48bcc8483ca?t=1790766644066",
-   "label": "5. Ley 5_2015 del Estatuto Basico del Empleado Publico. Capitulo VI (Tit. III) Deberes de los empleados publicos. Codigo de conducta",
-   "t": "1790766644066"
-  },
-  "/documents/20124/55031380/6.+Ley+53_1984+Incompatibilidades+del+personal+de+las+AAPP.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/6.+Ley+53_1984+Incompatibilidades+del+personal+de+las+AAPP.pdf/bb0a7cd8-ddf2-4a4a-bd0a-2d015fdab70b?t=1790766643468",
-   "label": "6. Ley 53_1984 Incompatibilidades del personal de las AAPP",
-   "t": "1790766643468"
-  },
-  "/documents/20124/55031380/Bases+Personal+Operativo+OEP+2026_FE.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/Bases+Personal+Operativo+OEP+2026_FE.pdf/b548b3ce-2fac-7b1b-52ef-486b86168025?t=1784013840262",
-   "label": "Bases Personal Operativo OEP 2026_FE",
-   "t": "1784013840262"
-  },
-  "/documents/20124/55031380/Instrucciones+para+formalizar+la+inscripción+PNI26+01.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/Instrucciones+para+formalizar+la+inscripci%C3%B3n+PNI26%2B01.pdf/f99c019c-92cd-2da1-d5a5-98367b72edb7?t=1783940162781",
-   "label": "Instrucciones para formalizar la inscripción PNI26 01",
-   "t": "1783940162781"
-  },
-  "/documents/20124/55031380/Preguntas+más+frecuentes+(FAQ)+PNI26+01.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/Preguntas+m%C3%A1s+frecuentes+%28FAQ%29+PNI26%2B01.pdf/27897f33-0f56-e614-b166-cd29be148a25?t=1783940111248",
-   "label": "Preguntas más frecuentes (FAQ) PNI26 01",
-   "t": "1783940111248"
-  },
-  "/documents/20124/55031380/Resolución+distribución+plazas+Adif+OEP+2026_FE.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/Resoluci%C3%B3n+distribuci%C3%B3n+plazas+Adif+OEP+2026_FE.pdf/d359a971-a763-ea8f-bbf6-71bc334e46fd?t=1784013875002",
-   "label": "Resolución distribución plazas Adif OEP 2026_FE",
-   "t": "1784013875002"
-  },
-  "/documents/20124/55031380/Temario+Maquinista+de+Entrada.pdf": {
-   "href": "https://www.adif.es/documents/20124/55031380/Temario+Maquinista+de+Entrada.pdf/d7d129b5-c840-bb2d-bafb-bbd6eb46937b?t=1790768273241",
-   "label": "Temario Maquinista de Entrada",
-   "t": "1790768273241"
-  }
- },
- "fail_count": 0,
- "pending_hash": null,
- "text_hash": "bebb4def997ad4c680cd28b7cbec0792c3c7160901359896c56d145eae0203c6"
+  "fail_count": 0,
+  "initialized": true,
+  "last_success_day": "2026-12-23",
+  "metadata_checked": {},
+  "outage_notified": false,
+  "outbox": [],
+  "page_url": "https://www.adif.es/w/pni26-01-personal-operativo",
+  "pending_hash": null,
+  "pending_removals": {},
+  "pending_text_count": 0,
+  "schema_version": 2,
+  "text_hash": "53db61bda963d6ad9aecb8660dc96a4731aaca479ff17b26d349678c37eb3486"
 }
