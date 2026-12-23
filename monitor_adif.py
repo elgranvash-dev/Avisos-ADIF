@@ -19,6 +19,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
@@ -26,6 +27,7 @@ from html.parser import HTMLParser
 PAGE_URL = os.environ.get("PAGE_URL", "https://www.adif.es/w/pni26-01-personal-operativo")
 CHECK_TEXT = os.environ.get("CHECK_TEXT", "1") == "1"
 STATE_FILE = os.environ.get("STATE_FILE", "state.json")
+MAX_FAILS = int(os.environ.get("MAX_FAILS", "6"))  # revisiones seguidas fallidas antes de marcar error
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
 THREAD_ID = os.environ.get("TELEGRAM_THREAD_ID", "")
@@ -68,10 +70,20 @@ class Page(HTMLParser):
             self._label.append(data)
 
 
-def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read().decode("utf-8", errors="replace")
+def fetch(url, attempts=3):
+    """Descarga la página con reintentos (ADIF falla a veces de forma puntual)."""
+    last = None
+    for i in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read().decode("utf-8", errors="replace")
+        except Exception as e:
+            last = e
+            print(f"Intento {i + 1}/{attempts} fallido: {e}", file=sys.stderr)
+            if i < attempts - 1:
+                time.sleep(15 * (i + 1))
+    raise last
 
 
 def analyse(raw):
@@ -132,16 +144,28 @@ def send_chunks(header, sections, footer=""):
 
 
 def main():
-    try:
-        docs, text_hash = analyse(fetch(PAGE_URL))
-    except Exception as e:
-        print(f"ERROR al leer la página: {e}", file=sys.stderr)
-        return 1
-
     state = None
     if os.path.exists(STATE_FILE):
         with open(STATE_FILE, encoding="utf-8") as f:
             state = json.load(f)
+
+    def fallo(motivo):
+        """Fallo de lectura: se tolera hasta MAX_FAILS revisiones seguidas; luego se marca en rojo."""
+        print(f"AVISO: {motivo}", file=sys.stderr)
+        if state is None:
+            return 1  # primera vez: no hay punto de partida
+        state["fail_count"] = state.get("fail_count", 0) + 1
+        with open(STATE_FILE, "w", encoding="utf-8") as f:
+            json.dump(state, f, ensure_ascii=False, indent=1, sort_keys=True)
+        if state["fail_count"] >= MAX_FAILS:
+            print(f"ERROR: {state['fail_count']} revisiones seguidas sin poder leer la página.", file=sys.stderr)
+            return 1
+        return 0
+
+    try:
+        docs, text_hash = analyse(fetch(PAGE_URL))
+    except Exception as e:
+        return fallo(f"no se pudo leer la página: {e}")
 
     footer = f'\n\n🔗 <a href="{html.escape(PAGE_URL, quote=True)}">Página oficial</a>'
 
@@ -152,8 +176,8 @@ def main():
     else:
         old = state["docs"]
         if not docs and old:
-            print("ERROR: la página no devolvió ningún documento (¿bloqueo o error?). No se actualiza nada.", file=sys.stderr)
-            return 1
+            return fallo("la página no devolvió ningún documento (¿mantenimiento o bloqueo?)")
+        state["fail_count"] = 0
 
         new = [d for k, d in docs.items() if k not in old]
         gone = [o for k, o in old.items() if k not in docs]
