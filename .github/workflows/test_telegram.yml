@@ -1,3 +1,4 @@
+
 name: Probar Telegram
 
 on:
@@ -11,31 +12,48 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      
-uses: actions/checkout@v6
+      - name: Configurar Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
 
-      
-uses: actions/setup-python@v6
-      with:
-        python-version: "3.12"
+      - name: Enviar mensaje de prueba
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
 
-      
-name: Enviar mensaje de prueba
-      env:
-        TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
-      run: |
-        python - <<'PY'
-        from monitor_adif import Config, send_telegram
+          token = os.environ["TELEGRAM_BOT_TOKEN"]
+          chat_id = os.environ["TELEGRAM_CHAT_ID"]
+          thread_id = os.environ.get("TELEGRAM_THREAD_ID")
 
-          config = Config.from_env()
+          payload = {
+              "chat_id": chat_id,
+              "text": "✅ <b>Avisos-ADIF V2</b>\nMensaje de prueba. El bot funciona correctamente.",
+              "parse_mode": "HTML"
+          }
 
-          send_telegram(
-              " <b>Avisos-ADIF V2</b>\n"
-              "Mensaje de prueba. El bot funciona correctamente.",
-              config
+          if thread_id:
+              payload["message_thread_id"] = int(thread_id)
+
+          url = f"https://api.telegram.org/bot{token}/sendMessage"
+
+          request = urllib.request.Request(
+              url,
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json"}
           )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              result = json.load(response)
+
+          if not result.get("ok"):
+              raise RuntimeError("Telegram ha rechazado el mensaje.")
 
           print("Mensaje enviado correctamente.")
           PY
