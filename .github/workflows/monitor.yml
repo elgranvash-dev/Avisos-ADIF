@@ -2,8 +2,9 @@ name: Vigilar página de ADIF
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # cada 15 minutos
-  workflow_dispatch:          # permite lanzarlo a mano desde la pestaña Actions
+    # Cada 15 min evitando el pico de carga del minuto 00.
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -14,25 +15,84 @@ concurrency:
 
 jobs:
   vigilar:
+    # Un solo escritor de state.json: la rama principal.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
+    env:
+      PAGE_URL: ${{ vars.PAGE_URL || 'https://www.adif.es/w/pni26-01-personal-operativo' }}
+      MONITOR_TITLE: ${{ vars.MONITOR_TITLE || 'ADIF · PNI26/01 Personal Operativo' }}
+      ALLOWED_HOSTS: ${{ vars.ALLOWED_HOSTS || 'www.adif.es,adif.es' }}
+      CONTENT_SCOPE: ${{ vars.CONTENT_SCOPE || '.rs-content-template' }}
+      EXPECTED_TEXT: ${{ vars.EXPECTED_TEXT || 'PNI26/01' }}
+      DOCUMENT_PATH_PREFIX: ${{ vars.DOCUMENT_PATH_PREFIX || '/documents/' }}
+      STATE_FILE: state.json
+      CHECK_TEXT: ${{ vars.CHECK_TEXT || '1' }}
+      MAX_FAILS: ${{ vars.MAX_FAILS || '6' }}
+      CONFIRMATIONS: ${{ vars.CONFIRMATIONS || '2' }}
+      MIN_DOCS: ${{ vars.MIN_DOCS || '1' }}
+      MAX_DROP_PERCENT: ${{ vars.MAX_DROP_PERCENT || '50' }}
+      VERIFY_MODE: ${{ vars.VERIFY_MODE || 'off' }}
+      VERIFY_PATTERN: ${{ vars.VERIFY_PATTERN }}
+      VERIFY_LIMIT: ${{ vars.VERIFY_LIMIT || '3' }}
+      VERIFY_INTERVAL: ${{ vars.VERIFY_INTERVAL || '3600' }}
+      MAX_PDF_BYTES: ${{ vars.MAX_PDF_BYTES || '5242880' }}
+      FETCH_ATTEMPTS: ${{ vars.FETCH_ATTEMPTS || '3' }}
+      FETCH_TIMEOUT: ${{ vars.FETCH_TIMEOUT || '25' }}
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
         with:
-          python-version: "3.12"
+          ref: main
 
-      - name: Comprobar la página y avisar por Telegram
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Ejecutar pruebas de regresión sin acceso de red
+        run: python -m unittest discover -s tests -v
+
+      - name: Detectar cambios y preparar avisos
+        id: collect
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          REQUIRE_TELEGRAM: '1'
+        run: python monitor_adif.py --collect-only
+
+      - name: Persistir referencia y cola antes de enviar
+        id: persist_collect
+        if: ${{ !cancelled() && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure') }}
+        shell: bash
+        run: |
+          git config user.name 'monitor-bot'
+          git config user.email 'monitor-bot@users.noreply.github.com'
+          if [[ -f state.json ]]; then
+            git add -- state.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Actualizar estado y cola del monitor'
+              # Nunca forzar el push: un conflicto queda visible en Actions.
+              git push origin HEAD:main
+            fi
+          fi
+
+      - name: Enviar avisos pendientes por Telegram
+        id: deliver
+        if: ${{ !cancelled() && steps.persist_collect.outcome == 'success' && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure') }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
-        run: python monitor_adif.py
+          REQUIRE_TELEGRAM: '1'
+        run: python monitor_adif.py --deliver-only
 
-      - name: Guardar el estado
+      - name: Guardar confirmaciones incluso si falla Telegram
+        if: ${{ !cancelled() && (steps.deliver.outcome == 'success' || steps.deliver.outcome == 'failure') }}
+        shell: bash
         run: |
-          git config user.name "monitor-bot"
-          git config user.email "monitor-bot@users.noreply.github.com"
-          git add state.json
-          git diff --cached --quiet || (git commit -m "Actualizar estado" && git push)
+          if [[ -f state.json ]]; then
+            git add -- state.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Confirmar avisos enviados por Telegram'
+              git push origin HEAD:main
+            fi
+          fi
