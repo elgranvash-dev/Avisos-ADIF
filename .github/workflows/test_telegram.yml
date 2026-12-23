@@ -1,0 +1,41 @@
+name: Probar Telegram
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-telegram:
+    runs-on: ubuntu-latest
+
+    steps:
+      
+uses: actions/checkout@v6
+
+      
+uses: actions/setup-python@v6
+      with:
+        python-version: "3.12"
+
+      
+name: Enviar mensaje de prueba
+      env:
+        TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
+      run: |
+        python - <<'PY'
+        from monitor_adif import Config, send_telegram
+
+          config = Config.from_env()
+
+          send_telegram(
+              " <b>Avisos-ADIF V2</b>\n"
+              "Mensaje de prueba. El bot funciona correctamente.",
+              config
+          )
+
+          print("Mensaje enviado correctamente.")
+          PY
